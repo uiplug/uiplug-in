@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "uiplug": {
+      "command": "npx",
+      "args": ["-y", "uiplug-mcp"],
+      "env": {
+        "UIPLUG_API_KEY": "${env:UIPLUG_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+.DS_Store
+# Accidental self-symlink at repo root (do not commit)
+/uiplug-plugin
+.env
+.env.*
+!.env.example
